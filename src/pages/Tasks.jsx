@@ -15,7 +15,6 @@ import {
   AlertTriangle,
   Building2,
 } from "lucide-react";
-
 import { PageHeader } from "../components/common/PageHeader";
 import { EmptyState } from "../components/common/EmptyState";
 import { ConfirmDialog } from "../components/common/ConfirmDialog";
