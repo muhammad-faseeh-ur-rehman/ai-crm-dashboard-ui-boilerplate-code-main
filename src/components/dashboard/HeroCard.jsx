@@ -12,7 +12,6 @@ export function HeroCard({ value = 0, label = "Pipeline value" }) {
       <div className="brand-gradient relative mt-5 overflow-hidden rounded-2xl p-5 text-white shadow-[var(--shadow-soft)]">
         {/* Decorative glow */}
         <div className="absolute -right-10 -top-12 h-40 w-40 rounded-full bg-white/10 blur-2xl" />
-
         <div className="relative flex items-start justify-between">
           <span className="font-display text-lg font-extrabold tracking-tight">
             TTP CRM
