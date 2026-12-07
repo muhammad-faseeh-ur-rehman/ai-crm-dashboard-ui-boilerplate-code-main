@@ -18,7 +18,6 @@ export function HeroCard({ value = 0, label = "Pipeline value" }) {
           </span>
           <Wifi className="h-6 w-6 rotate-90 opacity-90" />
         </div>
-
         <p className="relative mt-6 text-sm text-white/70">{label}</p>
         <p className="relative mt-1 font-display text-3xl font-bold tracking-tight">
           {currency(value)}
