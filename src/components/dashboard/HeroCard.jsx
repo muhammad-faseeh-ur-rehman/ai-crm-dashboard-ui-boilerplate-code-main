@@ -22,7 +22,6 @@ export function HeroCard({ value = 0, label = "Pipeline value" }) {
         <p className="relative mt-1 font-display text-3xl font-bold tracking-tight">
           {currency(value)}
         </p>
-
         <div className="relative mt-6 flex items-center justify-between text-sm">
           <span className="tracking-[0.2em] text-white/80">•••• PIPELINE</span>
           <span className="text-white/70">LIVE</span>
