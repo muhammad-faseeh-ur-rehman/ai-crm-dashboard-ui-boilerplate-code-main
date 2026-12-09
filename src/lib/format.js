@@ -16,7 +16,6 @@ export function timeOf(value) {
   const d = new Date(value);
   return isValid(d) ? format(d, "hh:mm a") : "";
 }
-
 /** Relative time: "3 days ago". */
 export function relative(value) {
   const d = new Date(value);
