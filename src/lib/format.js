@@ -12,7 +12,6 @@ export function shortDate(value) {
   const d = new Date(value);
   return isValid(d) ? format(d, "dd MMM yyyy") : "—";
 }
-
 /** "10:30 PM" time string. */
 export function timeOf(value) {
   const d = new Date(value);
