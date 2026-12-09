@@ -8,7 +8,6 @@ export function currency(value = 0, { compact = false } = {}) {
     maximumFractionDigits: compact ? 1 : 0,
   }).format(n);
 }
-/** Short, human date: "16 Jun 2025". */
 export function shortDate(value) {
   const d = new Date(value);
   return isValid(d) ? format(d, "dd MMM yyyy") : "—";
