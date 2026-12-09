@@ -1,5 +1,4 @@
 import { format, formatDistanceToNow, isValid } from "date-fns";
-
 /** Format a number as compact USD currency, e.g. 78989 -> "$78,989". */
 export function currency(value = 0, { compact = false } = {}) {
   const n = Number(value) || 0;
