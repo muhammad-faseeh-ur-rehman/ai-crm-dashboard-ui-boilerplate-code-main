@@ -22,8 +22,6 @@ const leadLite = (id) => {
   const l = leads.find((x) => x._id === id);
   return l ? { _id: l._id, name: l.name, company: l.company } : null;
 };
-
-/* ── Auth ───────────────────────────────────────────────────────────── */
 export const authApi = {
   // login: (data) => api.post("/auth/login", data),
   login: () => reply({ success: true, token: "mock-token", user: mockUser }),
