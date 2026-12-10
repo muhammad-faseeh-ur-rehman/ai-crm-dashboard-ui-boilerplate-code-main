@@ -12,7 +12,6 @@ let leads = makeLeads();
 let contacts = makeContacts();
 let notes = makeNotes();
 let tasks = makeTasks();
-
 const uid = () => "id_" + Math.random().toString(36).slice(2, 10);
 const clone = (d) => JSON.parse(JSON.stringify(d));
 // Resolve like a network call would: a short delay + a fresh copy of the data.
