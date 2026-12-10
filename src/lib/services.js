@@ -8,9 +8,6 @@ import {  mockUser,
   mockAiEmail,
   mockAiInsights,
 } from "./mockData";
-
-/* In-memory stores so create / edit / delete feel real during the UI phase.
-   They reset on page refresh — that's expected for a mock. */
 let leads = makeLeads();
 let contacts = makeContacts();
 let notes = makeNotes();
