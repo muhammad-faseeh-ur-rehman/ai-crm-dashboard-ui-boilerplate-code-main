@@ -1,21 +1,4 @@
-/* ─────────────────────────────────────────────────────────────────────────
-   API service layer — UI-ONLY BOILERPLATE (mock mode).
-
-   Every method currently resolves MOCK data from lib/mockData.js so the whole
-   app runs without a backend. The real axios calls are kept commented right
-   above each mock so that, once your backend is live, you:
-
-     1. Enable the axios client in lib/api.js (uncomment it there).
-     2. Uncomment the `import api` line below.
-     3. In each method, swap the mock line for the commented real line.
-
-   The shapes returned here match the real API exactly, so no page/component
-   needs to change.
-   ───────────────────────────────────────────────────────────────────────── */
-
-// import api from "./api";
-import {
-  mockUser,
+import {  mockUser,
   makeLeads,
   makeContacts,
   makeNotes,
