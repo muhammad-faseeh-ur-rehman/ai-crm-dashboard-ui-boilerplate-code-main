@@ -20,8 +20,6 @@ export function relative(value) {
   const d = new Date(value);
   return isValid(d) ? `${formatDistanceToNow(d)} ago` : "";
 }
-
-/** YYYY-MM-DD value for <input type="date"> binding. */
 export function dateInputValue(value) {
   const d = new Date(value);
   return isValid(d) ? format(d, "yyyy-MM-dd") : "";
