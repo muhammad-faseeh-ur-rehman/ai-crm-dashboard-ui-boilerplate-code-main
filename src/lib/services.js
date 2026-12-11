@@ -39,8 +39,6 @@ export const authApi = {
     return reply({ success: true, user: mockUser });
   },
 };
-
-/* ── Leads ──────────────────────────────────────────────────────────── */
 export const leadsApi = {
   // list: (params) => api.get("/leads", { params }),
   list: () => reply({ success: true, count: leads.length, leads }),
