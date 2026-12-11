@@ -17,7 +17,6 @@ const clone = (d) => JSON.parse(JSON.stringify(d));
 // Resolve like a network call would: a short delay + a fresh copy of the data.
 const reply = (data, ms = 250) =>
   new Promise((resolve) => setTimeout(() => resolve(clone(data)), ms));
-
 const leadLite = (id) => {
   const l = leads.find((x) => x._id === id);
   return l ? { _id: l._id, name: l.name, company: l.company } : null;
