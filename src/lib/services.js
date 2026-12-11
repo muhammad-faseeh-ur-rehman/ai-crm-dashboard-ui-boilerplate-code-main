@@ -22,8 +22,6 @@ const leadLite = (id) => {
 };
 export const authApi = {
   login: () => reply({ success: true, token: "mock-token", user: mockUser }),
-
-  // register: (data) => api.post("/auth/register", data),
   register: (data) =>
     reply({ success: true, token: "mock-token", user: { ...mockUser, ...data } }),
 
