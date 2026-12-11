@@ -21,7 +21,6 @@ const leadLite = (id) => {
   return l ? { _id: l._id, name: l.name, company: l.company } : null;
 };
 export const authApi = {
-  // login: (data) => api.post("/auth/login", data),
   login: () => reply({ success: true, token: "mock-token", user: mockUser }),
 
   // register: (data) => api.post("/auth/register", data),
