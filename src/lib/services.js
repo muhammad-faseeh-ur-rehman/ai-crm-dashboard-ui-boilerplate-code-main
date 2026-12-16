@@ -25,9 +25,6 @@ export const authApi = {
   register: (data) =>
     reply({ success: true, token: "mock-token", user: { ...mockUser, ...data } }),
 
-  // me: () => api.get("/auth/me"),
-  me: () => reply({ success: true, user: mockUser }),
-
   // updateProfile: (data) => api.put("/auth/profile", data),
   updateProfile: (data) => {
     Object.assign(mockUser, data);
