@@ -1,5 +1,4 @@
- works exactly like the real app. Delete this file — and switch
-   lib/services.js back to the real API calls — once your backend is ready.
+ib/services.js back to the real API calls — once your backend is ready.
    ───────────────────────────────────────────────────────────────────────── */
 
 const daysAgo = (n) => new Date(Date.now() - n * 86400000).toISOString();
