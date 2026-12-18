@@ -1,6 +1,4 @@
-
-   This file lets the entire frontend run WITHOUT a backend. lib/services.js
-   serves this data (with a tiny artificial delay) so every page, chart and
+rves this data (with a tiny artificial delay) so every page, chart and
    dialog works exactly like the real app. Delete this file — and switch
    lib/services.js back to the real API calls — once your backend is ready.
    ───────────────────────────────────────────────────────────────────────── */
