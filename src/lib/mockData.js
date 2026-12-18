@@ -1,4 +1,4 @@
-/* ─────────────────────────────────────────────────────────────────────────
+────────────────────────────────────────
    Mock data for the UI-only boilerplate.
 
    This file lets the entire frontend run WITHOUT a backend. lib/services.js
