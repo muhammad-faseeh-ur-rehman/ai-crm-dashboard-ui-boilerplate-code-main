@@ -1,10 +1,4 @@
-// import axios from "axios";
-
-/* localStorage key for the auth token — used by AuthContext (and by the real
-   API client below, once enabled). */
-export const TOKEN_KEY = "ttp_crm_token";
-
-/* ─────────────────────────────────────────────────────────────────────────
+ ─────────────────────────────────────────────────────────────────────────
    🔌 BACKEND INTEGRATION — currently DISABLED for the UI-only boilerplate.
 
    While building the UI we run entirely on mock data (see lib/mockData.js,
