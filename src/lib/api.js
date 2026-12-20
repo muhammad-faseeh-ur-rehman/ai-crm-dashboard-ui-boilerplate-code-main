@@ -1,13 +1,5 @@
 
 
-     1. Uncomment the `import axios` line at the top of this file.
-     2. Uncomment the whole block below.
-     3. In lib/services.js, swap each method from the mock version back to the
-        real `api.<method>(...)` call (both are kept side-by-side there).
-
-   That's the entire switch from "UI demo" to "fully wired app".
-   ───────────────────────────────────────────────────────────────────────── */
-
 /*
 const baseURL = import.meta.env.VITE_API_URL || "http://localhost:8000/api";
 
