@@ -1,8 +1,4 @@
- ─────────────────────────────────────────────────────────────────────────
-   🔌 BACKEND INTEGRATION — currently DISABLED for the UI-only boilerplate.
 
-   While building the UI we run entirely on mock data (see lib/mockData.js,
-   served through lib/services.js). When your Express backend is ready:
 
      1. Uncomment the `import axios` line at the top of this file.
      2. Uncomment the whole block below.
