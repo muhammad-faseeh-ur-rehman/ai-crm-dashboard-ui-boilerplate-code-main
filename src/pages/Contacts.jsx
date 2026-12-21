@@ -46,7 +46,6 @@ function useFlip(dep) {
     const el = containerRef.current;
     if (!el) return;
     const nodes = Array.from(el.querySelectorAll("[data-flip-id]"));
-
     const nextRects = new Map();
     nodes.forEach((n) => nextRects.set(n.dataset.flipId, n.getBoundingClientRect()));
 
