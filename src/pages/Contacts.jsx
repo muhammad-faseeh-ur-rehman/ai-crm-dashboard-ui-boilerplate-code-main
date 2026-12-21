@@ -18,7 +18,6 @@ import {
   Users,
 } from "lucide-react";
 import { toast } from "sonner";
-
 import { PageHeader } from "../components/common/PageHeader";
 import { EmptyState } from "../components/common/EmptyState";
 import { ConfirmDialog } from "../components/common/ConfirmDialog";
