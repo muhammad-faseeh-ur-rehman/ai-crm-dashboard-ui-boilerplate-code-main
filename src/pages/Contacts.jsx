@@ -38,7 +38,6 @@ import {
 import { contactsApi } from "../lib/services";
 import { relative, shortDate } from "../lib/format";
 import { cn } from "../lib/utils";
-
 function useFlip(dep) {
   const containerRef = useRef(null);
   const prevRects = useRef(new Map());
