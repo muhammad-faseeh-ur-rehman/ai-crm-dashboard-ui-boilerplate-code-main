@@ -47,7 +47,6 @@ function useFlip(dep) {
     const nodes = Array.from(el.querySelectorAll("[data-flip-id]"));
     const nextRects = new Map();
     nodes.forEach((n) => nextRects.set(n.dataset.flipId, n.getBoundingClientRect()));
-
     const reduce =
       typeof window !== "undefined" &&
       window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
