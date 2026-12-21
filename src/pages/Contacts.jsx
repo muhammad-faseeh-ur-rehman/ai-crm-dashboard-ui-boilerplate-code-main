@@ -50,7 +50,6 @@ function useFlip(dep) {
     const reduce =
       typeof window !== "undefined" &&
       window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
-
     if (!reduce) {
       nodes.forEach((n) => {
         const oldRect = prevRects.current.get(n.dataset.flipId);
