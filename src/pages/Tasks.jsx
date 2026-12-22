@@ -47,7 +47,6 @@ const PRIORITY_BAR = {
   Medium: "bg-amber-400",
   Low: "bg-slate-300",
 };
-
 const GROUPS = [
   { key: "overdue",   label: "Overdue",      labelClass: "text-rose-700",   countClass: "bg-rose-50 text-rose-700" },
   { key: "today",     label: "Due today",    labelClass: "text-amber-700",  countClass: "bg-amber-50 text-amber-700" },
@@ -55,7 +54,6 @@ const GROUPS = [
   { key: "nodate",    label: "No due date",  labelClass: "text-ink-soft",   countClass: "bg-surface-muted text-ink-soft" },
   { key: "completed", label: "Completed",    labelClass: "text-brand-700",  countClass: "bg-brand-50 text-brand-700" },
 ];
-
 const STATUS_TABS = [
   { value: "all",         label: "All" },
   { value: "Pending",     label: "Pending" },
