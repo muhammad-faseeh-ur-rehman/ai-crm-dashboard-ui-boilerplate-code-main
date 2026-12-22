@@ -42,7 +42,6 @@ import {
   PRIORITY_STYLES,
 } from "../lib/constants";
 import { cn } from "../lib/utils";
-
 const PRIORITY_BAR = {
   High: "bg-rose-400",
   Medium: "bg-amber-400",
