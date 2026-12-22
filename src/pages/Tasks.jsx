@@ -42,7 +42,6 @@ import {
   PRIORITY_STYLES,
 } from "../lib/constants";
 import { cn } from "../lib/utils";
-
 // ─── Priority accent bar colours ──────────────────────────────────────────────
 const PRIORITY_BAR = {
   High: "bg-rose-400",
