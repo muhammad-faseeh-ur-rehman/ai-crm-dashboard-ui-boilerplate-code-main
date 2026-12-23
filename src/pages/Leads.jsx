@@ -122,7 +122,6 @@ export default function Leads() {
     });
     return arr;
   }, [filtered, sort]);
-
   const filtersActive =
     filters.status || filters.priority || filters.source || filters.search;
   const toggleSort = (key) =>
