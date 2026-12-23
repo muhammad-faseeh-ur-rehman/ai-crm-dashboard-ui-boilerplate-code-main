@@ -69,8 +69,7 @@ export default function Leads() {
     LEAD_STAGES.forEach((s) => (c[s] = 0));
     (leads || []).forEach((l) => (c[l.status] = (c[l.status] || 0) + 1));
     return c;
-  }, [leads]);
-
+  }, [leads])
   const kpis = useMemo(() => {
     const list = leads || [];
     const open = list.filter((l) => l.status !== "Won" && l.status !== "Lost");
