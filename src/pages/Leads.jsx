@@ -44,7 +44,6 @@ import {
 } from "../lib/constants";
 import { cn } from "../lib/utils";
 import { toast } from "sonner";
-
 export default function Leads() {
   const [leads, setLeads] = useState(null);
   const [filters, setFilters] = useState({ status: "", priority: "", source: "", search: "" });
