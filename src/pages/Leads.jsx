@@ -50,7 +50,7 @@ export default function Leads() {
   const [filters, setFilters] = useState({ status: "", priority: "", source: "", search: "" });
   const [sort, setSort] = useState({ key: "updatedAt", dir: "desc" });
   const [selected, setSelected] = useState(() => new Set());
-  const [view, setView] = useState("table"); // "table" | "grid"
+  const [view, setView] = useState("table");
 
   const [formOpen, setFormOpen] = useState(false);
   const [editing, setEditing] = useState(null);
