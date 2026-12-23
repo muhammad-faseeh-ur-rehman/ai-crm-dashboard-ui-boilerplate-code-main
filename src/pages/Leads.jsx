@@ -50,7 +50,6 @@ export default function Leads() {
   const [sort, setSort] = useState({ key: "updatedAt", dir: "desc" });
   const [selected, setSelected] = useState(() => new Set());
   const [view, setView] = useState("table");
-
   const [formOpen, setFormOpen] = useState(false);
   const [editing, setEditing] = useState(null);
   const [drawerLead, setDrawerLead] = useState(null);
