@@ -56,7 +56,6 @@ export default function Leads() {
   const [toDelete, setToDelete] = useState(null); // single lead
   const [bulkOpen, setBulkOpen] = useState(false);
   const [deleting, setDeleting] = useState(false);
-
   const load = () => {
     setLeads(null);
     setSelected(new Set());
