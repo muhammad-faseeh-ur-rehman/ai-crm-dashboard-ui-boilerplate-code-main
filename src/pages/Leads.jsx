@@ -103,7 +103,6 @@ export default function Leads() {
       return true;
     });
   }, [leads, filters]);
-
   const sorted = useMemo(() => {
     const arr = [...filtered];
     const { key, dir } = sort;
