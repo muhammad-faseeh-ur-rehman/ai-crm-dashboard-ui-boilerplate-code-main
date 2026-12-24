@@ -68,7 +68,6 @@ function useFlip(dep) {
         }
       });
     }
-
     prevRects.current = nextRects;
   }, [dep]);
 
