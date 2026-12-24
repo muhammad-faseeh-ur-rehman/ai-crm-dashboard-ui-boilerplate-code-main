@@ -79,7 +79,6 @@ export default function Contacts() {
   const [contacts, setContacts] = useState(null);
   const [filters, setFilters] = useState({ search: "", tag: "" });
   const [view, setView] = useState("grid"); 
-
   const [formOpen, setFormOpen] = useState(false);
   const [editing, setEditing] = useState(null);   
   const [selected, setSelected] = useState(null); 
