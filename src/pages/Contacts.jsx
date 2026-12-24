@@ -164,7 +164,6 @@ export default function Contacts() {
     if (favLoading[contact._id]) return;
     const next = !contact.favorite;
     setFavLoading((prev) => ({ ...prev, [contact._id]: true }));
-    // Flip the star immediately in local state.
     setContacts((prev) =>
       (prev || []).map((c) => (c._id === contact._id ? { ...c, favorite: next } : c))
     );
