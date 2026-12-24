@@ -157,7 +157,6 @@ export default function Contacts() {
     setEditing(contact);
     setFormOpen(true);
   };
-
   const handleSaved = () => load();
   const toggleFavorite = async (e, contact) => {
     e.stopPropagation();
