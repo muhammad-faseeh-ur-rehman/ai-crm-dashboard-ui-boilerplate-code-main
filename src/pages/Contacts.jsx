@@ -74,7 +74,6 @@ function useFlip(dep) {
 
   return containerRef;
 }
-
 export default function Contacts() {
   const [contacts, setContacts] = useState(null);
   const [filters, setFilters] = useState({ search: "", tag: "" });
