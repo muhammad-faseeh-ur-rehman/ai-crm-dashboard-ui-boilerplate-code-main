@@ -149,7 +149,6 @@ export default function Contacts() {
     setEditing(null);
     setFormOpen(true);
   };
-
   const openEdit = (contact) => {
     setSelected(null);
     setEditing(contact);
