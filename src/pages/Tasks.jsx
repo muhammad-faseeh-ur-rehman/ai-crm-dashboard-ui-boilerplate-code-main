@@ -243,8 +243,6 @@ function TaskRow({ task, onToggle, onEdit, onDelete }) {
         {task.description && (
           <p className="mt-0.5 truncate text-xs text-ink-soft">{task.description}</p>
         )}
-
-
         <div className="mt-2 flex flex-wrap items-center gap-1.5">
           {task.dueDate && (
             <span
