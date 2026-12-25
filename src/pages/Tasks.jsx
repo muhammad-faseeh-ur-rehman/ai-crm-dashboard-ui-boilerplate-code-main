@@ -77,7 +77,6 @@ function groupKey(task) {
 }
 function TaskFormDialog({ open, onClose, task, leads, onSaved }) {
   const isEdit = Boolean(task);
-
   const {
     register,
     handleSubmit,
