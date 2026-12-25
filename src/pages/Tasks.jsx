@@ -75,7 +75,6 @@ function groupKey(task) {
   if (isPast(d)) return "overdue";
   return "upcoming";
 }
-
 function TaskFormDialog({ open, onClose, task, leads, onSaved }) {
   const isEdit = Boolean(task);
 
