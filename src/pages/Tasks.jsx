@@ -145,7 +145,6 @@ function TaskFormDialog({ open, onClose, task, leads, onSaved }) {
         <Field label="Description">
           <Textarea rows={3} placeholder="Optional notes…" {...register("description")} />
         </Field>
-
         <div className="grid grid-cols-2 gap-3">
 
           <Field label="Due date">
