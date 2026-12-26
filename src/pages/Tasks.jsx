@@ -495,7 +495,6 @@ export default function Tasks() {
         leads={leads}
         onSaved={load}
       />
-
       <ConfirmDialog
         open={Boolean(toDelete)}
         onClose={() => setToDelete(null)}
