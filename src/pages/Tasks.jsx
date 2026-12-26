@@ -236,7 +236,6 @@ function TaskRow({ task, onToggle, onEdit, onDelete }) {
         >
           {task.title}
         </p>
-
         {task.description && (
           <p className="mt-0.5 truncate text-xs text-ink-soft">{task.description}</p>
         )}
