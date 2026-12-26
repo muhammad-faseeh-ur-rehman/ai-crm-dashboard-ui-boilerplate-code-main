@@ -167,7 +167,6 @@ function TaskFormDialog({ open, onClose, task, leads, onSaved }) {
             ))}
           </Select>
         </Field>
-
         <Field label="Linked lead">
           <Select {...register("relatedLead")}>
             <option value="">No linked lead</option>
