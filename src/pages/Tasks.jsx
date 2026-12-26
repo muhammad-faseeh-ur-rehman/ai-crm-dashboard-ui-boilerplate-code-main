@@ -337,8 +337,6 @@ function ProgressCard({ completed, total }) {
 export default function Tasks() {
   const [tasks, setTasks] = useState(null);
   const [leads, setLeads] = useState([]);
-
-  // UI state
   const [tab, setTab] = useState("all");
   const [formOpen, setFormOpen] = useState(false);
   const [editing, setEditing] = useState(null);
