@@ -66,7 +66,6 @@ function isOverdue(task) {
   const d = new Date(task.dueDate);
   return isPast(d) && !isToday(d);
 }
-
 function groupKey(task) {
   if (task.status === "Completed") return "completed";
   if (!task.dueDate) return "nodate";
