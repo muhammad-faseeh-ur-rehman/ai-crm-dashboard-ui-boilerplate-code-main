@@ -335,7 +335,6 @@ function ProgressCard({ completed, total }) {
 }
 
 export default function Tasks() {
-  // Raw data
   const [tasks, setTasks] = useState(null);
   const [leads, setLeads] = useState([]);
 
