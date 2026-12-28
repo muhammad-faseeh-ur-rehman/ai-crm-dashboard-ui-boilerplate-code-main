@@ -177,7 +177,6 @@ function Column({ stage, leads }) {
   return (
     <div className="flex w-80 shrink-0 flex-col">
       <div className={cn("mb-2 h-1 w-full rounded-full", style.bar)} />
-
       <div className="mb-3 flex items-center justify-between px-1">
         <div className="flex items-center gap-2">
           <span className={cn("h-2.5 w-2.5 rounded-full", style.dot)} />
