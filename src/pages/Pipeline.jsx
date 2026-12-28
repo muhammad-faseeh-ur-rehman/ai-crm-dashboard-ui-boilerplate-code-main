@@ -50,7 +50,6 @@ export default function Pipeline() {
     if (id in board) return id;
     return PIPELINE_STAGES.find((s) => board[s].some((l) => l._id === id));
   };
-
   const activeLead = activeId
     ? Object.values(board).flat().find((l) => l._id === activeId)
     : null;
