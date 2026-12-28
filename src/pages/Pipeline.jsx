@@ -44,7 +44,6 @@ export default function Pipeline() {
       .then((res) => setBoard(toBoard(res.leads)))
       .catch(() => setBoard(toBoard([])));
   }, []);
-
   if (!board) return <Spinner />;
 
   const findContainer = (id) => {
