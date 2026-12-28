@@ -58,7 +58,6 @@ export default function Pipeline() {
     const from = findContainer(active.id);
     const to = findContainer(over.id);
     if (!from || !to || from === to) return;
-
     setBoard((prev) => {
       const fromItems = [...prev[from]];
       const toItems = [...prev[to]];
