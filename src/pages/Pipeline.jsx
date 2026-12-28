@@ -101,7 +101,6 @@ export default function Pipeline() {
   const wonValue = wonLeads.reduce((s, l) => s + (l.value || 0), 0);
   const closedCount = wonLeads.length + (board.Lost?.length || 0);
   const winRate = closedCount > 0 ? Math.round((wonLeads.length / closedCount) * 100) : 0;
-
   return (
     <div className="space-y-6">
       <PageHeader
