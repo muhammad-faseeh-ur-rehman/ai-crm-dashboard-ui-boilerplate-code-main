@@ -106,7 +106,6 @@ export default function Pipeline() {
         title="Pipeline"
         subtitle={`${allLeads.length} leads · ${currency(totalValue, { compact: true })} in play`}
       />
-
       <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
         <StatTile
           icon={DollarSign}
