@@ -200,7 +200,6 @@ export default function Contacts() {
           <Plus className="h-4 w-4" /> Add contact
         </Button>
       </PageHeader>
-
       <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
         <StatTile
           icon={Users}
