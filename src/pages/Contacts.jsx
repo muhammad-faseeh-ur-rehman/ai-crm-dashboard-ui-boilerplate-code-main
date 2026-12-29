@@ -54,7 +54,7 @@ function useFlip(dep) {
       nodes.forEach((n) => {
         const oldRect = prevRects.current.get(n.dataset.flipId);
         const newRect = nextRects.get(n.dataset.flipId);
-        if (!oldRect) return; // newly added card — no slide-in
+        if (!oldRect) return; 
         const dx = oldRect.left - newRect.left;
         const dy = oldRect.top - newRect.top;
         if (dx || dy) {
