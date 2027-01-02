@@ -34,7 +34,6 @@ export const leadsApi = {
   // list: (params) => api.get("/leads", { params }),
   list: () => reply({ success: true, count: leads.length, leads }),
 
-  // get: (id) => api.get(`/leads/${id}`),
   get: (id) => reply({ success: true, lead: leads.find((l) => l._id === id) }),
 
   // create: (data) => api.post("/leads", data),
