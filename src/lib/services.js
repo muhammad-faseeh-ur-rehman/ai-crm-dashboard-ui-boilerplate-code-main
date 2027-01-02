@@ -31,7 +31,6 @@ export const authApi = {
   },
 };
 export const leadsApi = {
- 
   list: () => reply({ success: true, count: leads.length, leads }),
 
   get: (id) => reply({ success: true, lead: leads.find((l) => l._id === id) }),
